@@ -1,10 +1,10 @@
 {
- "version": 16,
- "updated": "2026-11-28",
+ "version": 17,
+ "updated": "2026-11-29",
  "schema": 1,
- "quotes": 55,
+ "quotes": 58,
  "categories": {
-  "philosophy": 55,
+  "philosophy": 58,
   "literature": 0,
   "game": 0,
   "movie": 0,
